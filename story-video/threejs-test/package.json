@@ -1,0 +1,17 @@
+{
+  "name": "threejs-story-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "still": "remotion still src/index.jsx Test out/still.png --gl=angle --frame=150",
+    "draft": "remotion render src/index.jsx Test out/draft.mp4 --gl=angle --scale=0.5",
+    "final": "remotion render src/index.jsx Test out/final.mp4 --gl=angle --crf=16"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.546",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.546",
+    "three": "0.169.0"
+  }
+}
